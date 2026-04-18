@@ -1,0 +1,5 @@
+/**/.env
+pprof-out/*
+gen/**/*
+bin/
+*.out
