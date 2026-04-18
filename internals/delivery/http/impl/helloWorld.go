@@ -5,8 +5,8 @@ import (
 	"strconv"
 
 	"github.com/gofiber/fiber/v2"
-	"github.com/triasbrata/adios/internals/entities"
-	"github.com/triasbrata/higo/instrumentation"
+	"github.com/triasbrata/higo/internals/entities"
+	"github.com/triasbrata/higo-framework/instrumentation"
 )
 
 func (h *httpHandler) CurrentWether(c *fiber.Ctx) error {

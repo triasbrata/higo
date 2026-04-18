@@ -1,8 +1,8 @@
 package http
 
 import (
-	"github.com/triasbrata/higo/routers"
-	"github.com/triasbrata/higo/server/http"
+	"github.com/triasbrata/higo-framework/routers"
+	"github.com/triasbrata/higo-framework/server/http"
 
 	"go.uber.org/fx"
 )

@@ -4,9 +4,9 @@ import (
 	"context"
 	"log"
 
-	v1 "github.com/triasbrata/adios/gen/proto_go/weather/v1"
-	"github.com/triasbrata/adios/internals/repositories/weather"
-	"github.com/triasbrata/higo/instrumentation"
+	v1 "github.com/triasbrata/higo/gen/proto_go/weather/v1"
+	"github.com/triasbrata/higo/internals/repositories/weather"
+	"github.com/triasbrata/higo-framework/instrumentation"
 	"google.golang.org/grpc"
 )
 

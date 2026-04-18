@@ -1,13 +1,13 @@
 package bootstrap
 
 import (
-	"github.com/triasbrata/adios/internals/config"
-	"github.com/triasbrata/adios/internals/delivery"
-	"github.com/triasbrata/higo/instrumentation"
-	"github.com/triasbrata/higo/log"
-	"github.com/triasbrata/higo/pyroscope"
-	"github.com/triasbrata/higo/secrets"
-	pkgGrpc "github.com/triasbrata/higo/server/grpc"
+	"github.com/triasbrata/higo/internals/config"
+	"github.com/triasbrata/higo/internals/delivery"
+	"github.com/triasbrata/higo-framework/instrumentation"
+	"github.com/triasbrata/higo-framework/log"
+	"github.com/triasbrata/higo-framework/pyroscope"
+	"github.com/triasbrata/higo-framework/secrets"
+	pkgGrpc "github.com/triasbrata/higo-framework/server/grpc"
 	"go.opentelemetry.io/otel/attribute"
 	semconv "go.opentelemetry.io/otel/semconv/v1.31.0"
 	"go.uber.org/fx"

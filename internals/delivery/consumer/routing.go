@@ -1,8 +1,8 @@
 package consumer
 
 import (
-	cmr "github.com/triasbrata/higo/messagebroker/consumer"
-	"github.com/triasbrata/higo/middleware"
+	cmr "github.com/triasbrata/higo-framework/messagebroker/consumer"
+	"github.com/triasbrata/higo-framework/middleware"
 )
 
 func NewRoutingConsumer(chandler ConsumerHandler, builder cmr.ConsumerBuilder) {

@@ -1,12 +1,12 @@
 package config
 
 import (
-	"github.com/triasbrata/higo/instrumentation"
-	"github.com/triasbrata/higo/messagebroker/broker/impl"
-	pypkg "github.com/triasbrata/higo/pyroscope"
-	serverConsumer "github.com/triasbrata/higo/server/consumer"
-	grpcserver "github.com/triasbrata/higo/server/grpc"
-	httpserver "github.com/triasbrata/higo/server/http"
+	"github.com/triasbrata/higo-framework/instrumentation"
+	"github.com/triasbrata/higo-framework/messagebroker/broker/impl"
+	pypkg "github.com/triasbrata/higo-framework/pyroscope"
+	serverConsumer "github.com/triasbrata/higo-framework/server/consumer"
+	grpcserver "github.com/triasbrata/higo-framework/server/grpc"
+	httpserver "github.com/triasbrata/higo-framework/server/http"
 )
 
 type ConsumerConfig = serverConsumer.ConsumerServerConfig

@@ -1,9 +1,9 @@
 package impl
 
 import (
-	"github.com/triasbrata/adios/internals/config"
-	httpDelivery "github.com/triasbrata/adios/internals/delivery/http"
-	"github.com/triasbrata/adios/internals/service/weather"
+	"github.com/triasbrata/higo/internals/config"
+	httpDelivery "github.com/triasbrata/higo/internals/delivery/http"
+	"github.com/triasbrata/higo/internals/service/weather"
 )
 
 type httpHandler struct {

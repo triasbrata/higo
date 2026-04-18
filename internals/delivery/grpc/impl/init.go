@@ -5,9 +5,9 @@ import (
 	"log"
 	"math/rand"
 
-	v1 "github.com/triasbrata/adios/gen/proto_go/weather/v1"
-	"github.com/triasbrata/adios/internals/delivery/grpc"
-	"github.com/triasbrata/higo/instrumentation"
+	v1 "github.com/triasbrata/higo/gen/proto_go/weather/v1"
+	"github.com/triasbrata/higo/internals/delivery/grpc"
+	"github.com/triasbrata/higo-framework/instrumentation"
 )
 
 type weatherHandler struct {

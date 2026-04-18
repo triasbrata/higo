@@ -1,7 +1,7 @@
 package main
 
 import (
-	"github.com/triasbrata/adios/internals/bootstrap"
+	"github.com/triasbrata/higo/internals/bootstrap"
 	"go.uber.org/fx"
 )
 

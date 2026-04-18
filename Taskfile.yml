@@ -7,7 +7,7 @@ tasks:
       - go build -o ../../http_service ./...
   run-http:
     env:
-      APP_NAME: "http-adios"
+      APP_NAME: "http-higo"
     cmds:
       - task: build-http
       - ./http_service
@@ -18,7 +18,7 @@ tasks:
       - go build -o ../../consumer_service ./...
   run-consumer:
     env:
-      APP_NAME: "consumer-adios"
+      APP_NAME: "consumer-higo"
     cmds:
       - task: build-consumer
       - ./consumer_service
@@ -29,7 +29,7 @@ tasks:
       - go build -o ../../grpc_service ./...
   run-grpc:
     env:
-      APP_NAME: "grpc-adios"
+      APP_NAME: "grpc-higo"
     cmds:
       - task: build-grpc
       - ./grpc_service

@@ -1,17 +1,17 @@
 package delivery
 
 import (
-	v1 "github.com/triasbrata/adios/gen/proto_go/weather/v1"
-	"github.com/triasbrata/adios/internals/delivery/consumer"
-	implConsumer "github.com/triasbrata/adios/internals/delivery/consumer/impl"
-	hGrpc "github.com/triasbrata/adios/internals/delivery/grpc"
-	"github.com/triasbrata/adios/internals/delivery/grpc/impl"
-	"github.com/triasbrata/adios/internals/delivery/http"
-	implHttp "github.com/triasbrata/adios/internals/delivery/http/impl"
-	"github.com/triasbrata/adios/internals/service"
-	cmr "github.com/triasbrata/higo/messagebroker/consumer"
-	serverConsumer "github.com/triasbrata/higo/server/consumer"
-	serverGrpc "github.com/triasbrata/higo/server/grpc"
+	v1 "github.com/triasbrata/higo/gen/proto_go/weather/v1"
+	"github.com/triasbrata/higo/internals/delivery/consumer"
+	implConsumer "github.com/triasbrata/higo/internals/delivery/consumer/impl"
+	hGrpc "github.com/triasbrata/higo/internals/delivery/grpc"
+	"github.com/triasbrata/higo/internals/delivery/grpc/impl"
+	"github.com/triasbrata/higo/internals/delivery/http"
+	implHttp "github.com/triasbrata/higo/internals/delivery/http/impl"
+	"github.com/triasbrata/higo/internals/service"
+	cmr "github.com/triasbrata/higo-framework/messagebroker/consumer"
+	serverConsumer "github.com/triasbrata/higo-framework/server/consumer"
+	serverGrpc "github.com/triasbrata/higo-framework/server/grpc"
 	"go.uber.org/fx"
 	"google.golang.org/grpc"
 )

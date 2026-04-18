@@ -3,7 +3,7 @@ package weather
 import (
 	"context"
 
-	v1 "github.com/triasbrata/adios/gen/proto_go/weather/v1"
+	v1 "github.com/triasbrata/higo/gen/proto_go/weather/v1"
 )
 
 type WeatherServiceRepo interface {

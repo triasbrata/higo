@@ -5,12 +5,12 @@ import (
 	"os"
 	"time"
 
-	"github.com/triasbrata/higo/instrumentation"
-	"github.com/triasbrata/higo/messagebroker/broker/impl"
-	pypkg "github.com/triasbrata/higo/pyroscope"
-	grpcserver "github.com/triasbrata/higo/server/grpc"
-	httpserver "github.com/triasbrata/higo/server/http"
-	"github.com/triasbrata/higo/secrets"
+	"github.com/triasbrata/higo-framework/instrumentation"
+	"github.com/triasbrata/higo-framework/messagebroker/broker/impl"
+	pypkg "github.com/triasbrata/higo-framework/pyroscope"
+	grpcserver "github.com/triasbrata/higo-framework/server/grpc"
+	httpserver "github.com/triasbrata/higo-framework/server/http"
+	"github.com/triasbrata/higo-framework/secrets"
 )
 
 func NewConfigEnv(secret secrets.Secret) (*Config, error) {

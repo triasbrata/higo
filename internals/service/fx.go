@@ -3,11 +3,11 @@ package service
 import (
 	"context"
 
-	"github.com/triasbrata/adios/internals/repositories"
-	"github.com/triasbrata/adios/internals/service/weather/impl"
-	"github.com/triasbrata/higo/messagebroker/broker"
-	"github.com/triasbrata/higo/messagebroker/publisher"
-	"github.com/triasbrata/higo/middleware"
+	"github.com/triasbrata/higo/internals/repositories"
+	"github.com/triasbrata/higo/internals/service/weather/impl"
+	"github.com/triasbrata/higo-framework/messagebroker/broker"
+	"github.com/triasbrata/higo-framework/messagebroker/publisher"
+	"github.com/triasbrata/higo-framework/middleware"
 	"go.uber.org/fx"
 )
 

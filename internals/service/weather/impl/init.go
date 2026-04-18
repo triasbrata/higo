@@ -4,13 +4,13 @@ import (
 	"context"
 
 	"github.com/bytedance/sonic"
-	v1 "github.com/triasbrata/adios/gen/proto_go/weather/v1"
-	"github.com/triasbrata/adios/internals/config"
-	"github.com/triasbrata/adios/internals/entities"
-	"github.com/triasbrata/adios/internals/repositories/weather"
-	sWeather "github.com/triasbrata/adios/internals/service/weather"
-	"github.com/triasbrata/higo/instrumentation"
-	"github.com/triasbrata/higo/messagebroker/publisher"
+	v1 "github.com/triasbrata/higo/gen/proto_go/weather/v1"
+	"github.com/triasbrata/higo/internals/config"
+	"github.com/triasbrata/higo/internals/entities"
+	"github.com/triasbrata/higo/internals/repositories/weather"
+	sWeather "github.com/triasbrata/higo/internals/service/weather"
+	"github.com/triasbrata/higo-framework/instrumentation"
+	"github.com/triasbrata/higo-framework/messagebroker/publisher"
 )
 
 type srv struct {

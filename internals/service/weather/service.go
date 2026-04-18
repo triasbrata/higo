@@ -3,7 +3,7 @@ package weather
 import (
 	"context"
 
-	"github.com/triasbrata/adios/internals/entities"
+	"github.com/triasbrata/higo/internals/entities"
 )
 
 type WeatherService interface {

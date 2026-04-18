@@ -1,8 +1,8 @@
 package repositories
 
 import (
-	"github.com/triasbrata/adios/internals/config"
-	implWeather "github.com/triasbrata/adios/internals/repositories/weather/impl"
+	"github.com/triasbrata/higo/internals/config"
+	implWeather "github.com/triasbrata/higo/internals/repositories/weather/impl"
 	"go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc"
 	"go.opentelemetry.io/otel"
 	"go.opentelemetry.io/otel/trace"

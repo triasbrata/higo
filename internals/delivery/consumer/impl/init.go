@@ -5,9 +5,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	cmr "github.com/triasbrata/adios/internals/delivery/consumer"
-	"github.com/triasbrata/higo/instrumentation"
-	"github.com/triasbrata/higo/messagebroker/consumer"
+	cmr "github.com/triasbrata/higo/internals/delivery/consumer"
+	"github.com/triasbrata/higo-framework/instrumentation"
+	"github.com/triasbrata/higo-framework/messagebroker/consumer"
 )
 
 type handler struct {
